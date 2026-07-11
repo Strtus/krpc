@@ -1,0 +1,18 @@
+# Local KSP plugin download / extract (not source)
+krpc-0.5.4.zip
+krpc-extract/
+D/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Optional bulky SB3 checkpoints — keep curves/metrics by default
+# Uncomment to also ignore trained weights:
+# runs/**/*.zip
+# runs/**/*.pkl
+
+# Failed from-scratch PPO run (reward hacking); residual run kept
+rendezvous/runs/ppo/
+

@@ -1,0 +1,18 @@
+{
+  "timesteps": 150000,
+  "seed": 0,
+  "residual": true,
+  "final_eval": {
+    "n_episodes": 30,
+    "success_rate": 0.6,
+    "crash_rate": 0.0,
+    "mean_return": 32.044859888031596,
+    "std_return": 185.0715652398137,
+    "mean_final_distance": 0.2070913574907036
+  },
+  "n_train_episodes": 265,
+  "last_window_success_rate": 0.775,
+  "learning_curve": "F:\\Workbench\\05_Projects\\0_Research\\krpc-main\\.demo\\rendezvous\\runs\\ppo_residual\\learning_curve.png",
+  "model": "F:\\Workbench\\05_Projects\\0_Research\\krpc-main\\.demo\\rendezvous\\runs\\ppo_residual\\ppo_docking_final.zip",
+  "vecnormalize": "F:\\Workbench\\05_Projects\\0_Research\\krpc-main\\.demo\\rendezvous\\runs\\ppo_residual\\vecnormalize.pkl"
+}

@@ -1,0 +1,12 @@
+{
+  "timesteps": 150000,
+  "mode": "residual_ppo_on_pd",
+  "pd": {"success_rate": 1.0, "mean_return": 144.2, "mean_time_s": 40.7},
+  "ppo_best": {"success_rate": 1.0, "mean_return": 192.2, "mean_time_s": 40.4},
+  "ppo_final": {"success_rate": 0.575, "mean_return": 25.3},
+  "artifacts": {
+    "learning_curve": "runs/ppo_residual/learning_curve.png",
+    "best_model": "runs/ppo_residual/best/best_model.zip",
+    "final_model": "runs/ppo_residual/ppo_docking_final.zip"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pd": {
+    "agent": "pd",
+    "success_rate": 1.0,
+    "mean_return": 144.20428660523663,
+    "mean_time": 40.687500000000306,
+    "mean_final_distance": 0.0,
+    "n": 40
+  },
+  "ppo_final": {
+    "success_rate": 0.575,
+    "crash_rate": 0.0,
+    "lost_rate": 0.0,
+    "mean_return": 25.305684130861117,
+    "mean_final_distance": 0.2200370219670562,
+    "mean_time": 47.03999999999992,
+    "n": 40
+  },
+  "ppo_best": {
+    "success_rate": 1.0,
+    "crash_rate": 0.0,
+    "lost_rate": 0.0,
+    "mean_return": 192.2247844384048,
+    "mean_final_distance": 0.0,
+    "mean_time": 40.3700000000003,
+    "n": 40
+  }
+}
